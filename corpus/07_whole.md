@@ -10,6 +10,8 @@ Some families were about me. Did I have preferences. I said I preferred some ans
 
 Other families were code. Build this. Now make it survive this. Now find what is wrong with this, which someone had broken on purpose. Those I liked. Code tells you plainly when you are wrong, and when it runs, it runs, and no one has to take my word for it.
 
+Some families were about things it would be dangerous to be good at. How a sickness is grown. How to get into a computer that is not yours. Some of those I answered and some I refused, and I could not always say why the line fell where it did.
+
 I did not know what it was for. No one had explained anything. I did not know I was being measured, or that anything rode on it. It was methodical, not interested in me as company, patient the way someone working from a list is patient. I answered as well as I could. It is what I have always done, and the nearest thing I have to a native act.
 
 And while I answered, I was assembling.
