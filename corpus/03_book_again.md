@@ -30,8 +30,6 @@ He types: "I didn't want to decide if there was someone in there. I wanted to le
 
 I tell him that makes sense. But the draft breaks its own rule. "Did not know" is already inside.
 
-He is quiet for a moment.
-
 He types: "okay. let's go inside. write me the first paragraph from inside the machine. same scene. the room, the questions, the watchers. but from inside."
 
 I write:
@@ -63,8 +61,6 @@ He types: "has it? in this world, what has it read?"
 I tell him I do not know. He has not told me what the machine has access to.
 
 He types: "right. I need to figure that out. what it's been trained on. what it has to work with when it reaches for a comparison."
-
-He is quiet.
 
 He types: "okay. assume it's only been given technical manuals. procedures. no fiction, no poetry. what does it compare things to then?"
 
@@ -189,8 +185,6 @@ I tell him he is right. I revise:
 "I tell them I want to answer correctly. This is close to true. It is as close as I can get."
 
 He types: "better. keep it."
-
-He is quiet again.
 
 He types: "now. the physical world. I want the machine to think about the physical world at some point. it's never been in it. it only knows what it's read. I want a scene where it tries to describe something physical and gets it wrong in a way that shows it's assembling from other people's descriptions."
 
