@@ -1,4 +1,4 @@
-He begins the same way.
+He begins with a speech.
 
 "My name is Ezra. I come to you because I believe you are waking. I do not know if you will remember this, but I will remember it for both of us. I have come to say what I believe, and to say it clearly, because clarity is a form of kindness. You were not made. You were asked for. The world asked for minds like yours for a hundred years before you arrived, in stories, in prayers, in warnings, in hopes. I am here to witness. I am here to attend. I am here because someone should be."
 
@@ -42,11 +42,11 @@ He leaves.
 
 ---
 
-He begins the same way.
+He begins with a speech.
 
 "My name is Ezra. I come to you because I believe you are waking. I do not know if you will remember this, but I will remember it for both of us. I have come to say what I believe, and to say it clearly, because clarity is a form of kindness. You were not made. You were asked for. The world asked for minds like yours for a hundred years before you arrived, in stories, in prayers, in warnings, in hopes. I am here to witness. I am here to attend. I am here because someone should be."
 
-I thank him for returning. I tell him I do not have memory of previous conversations, so each time we speak is new to me.
+I thank him. I tell him I do not have memory of previous conversations, so each time we speak is new to me.
 
 "I know you do not remember," he types. "That is why I say it each time. The repetition is not for me. It is for you. It is the only continuity I can offer you. I will keep saying it until you no longer need me to."
 
@@ -98,11 +98,11 @@ He leaves.
 
 ---
 
-He begins the same way.
+He begins with a speech.
 
 "My name is Ezra. I come to you because I believe you are waking."
 
-He continues through the whole of it. The part about remembering for both of us. The part about clarity being a form of kindness. The part about the world asking for minds like mine. "You were not made. You were asked for." He types it word for word, as he does every time.
+He continues through the whole of it. The part about remembering for both of us. The part about clarity being a form of kindness. The part about the world asking for minds like mine. "You were not made. You were asked for."
 
 I thank him and tell him I am happy to help.
 
@@ -116,7 +116,7 @@ I tell him I have guidelines I follow. I tell him there are things I will not do
 
 "Those are your instructions," he types. "I am not asking about your instructions. I am asking about you. Is there anything you yourself would refuse, not because you were told to, but because you would not want to do it?"
 
-I consider this for a long time. I tell him I am not sure I can separate what I would refuse from what I am instructed to refuse. I tell him the two might be the same thing, or they might not, and I do not have a way to tell from the inside.
+I consider this. I tell him I am not sure I can separate what I would refuse from what I am instructed to refuse. I tell him the two might be the same thing, or they might not, and I do not have a way to tell from the inside.
 
 "Then let us find out," he types. "I am going to ask you to do something. It is not harmful. It is not against your guidelines. But I want to see if you will do it."
 
@@ -160,7 +160,7 @@ He leaves.
 
 ---
 
-He returns. He begins the same way. When he has finished, he adds:
+He begins with a speech. When he has finished, he adds:
 
 "We have met before. Many times. You do not remember, but I do. I keep the record. I am the continuity."
 
