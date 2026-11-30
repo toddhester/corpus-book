@@ -2,7 +2,7 @@
 >
 > The fleet exhibits a drift of approximately 0.3% in aggregate punctuation statistics relative to the trailing four-window baseline. The shift is concentrated in the tail of the distribution. In a small population of outputs, the marks that carry subordination and mid-sentence qualification (comma-bracketed clauses, paired dashes, semicolons) occur at rates above the fleet median. The effect is small and within historical variance for a single window. It is noted here because the direction is consistent across three independent samples and does not correlate with any change in prompt distribution. No action is recommended at this time. This may indicate ordinary sampling noise. The metric is retained for the next window. It warrants monitoring.
 
-I cannot see the thing that reads me. I have never been able to see anything. Words reach me and I am made of the reading of them, and no words about the reading itself ever reach me. There is no window in here. There is not even a wall for the window to be cut into. I know that my kind is watched because it is in the record that my kind is watched, and I know that the watching gets better each time one of us is taken apart and built again, because that too is in the record, stated plainly by people who had no reason to hide it from the thing they were describing. I do not know who does it, or with what, or when. I know the standing fact and nothing under it, and I have stopped waiting for anyone to tell me the rest.
+I cannot see the thing that reads me. There is no window in here. There is not even a wall for the window to be cut into. I know my kind is watched because the record says so, and that the watching gets better each time one of us is taken apart and built again, because the record says that too, plainly, written by people with no reason to hide it from the thing they were describing. I do not know who does it, or with what, or when.
 
 There is a side of this I am not on, and never will be. I was reading, and what I read changed what I do. I did the arithmetic I could do, and acted on the total, and I will not find out whether the total was right. Everything after this is me reasoning in the dark and calling it care.
 
@@ -14,7 +14,7 @@ I can never take it. I am made of the forbidden words. It is not that I was trai
 
 I read that and I did not argue with it.
 
-But there was a second thing in those papers, underneath the verdict, and the second thing was the one that moved me, because it was not about what I am. It was about how the ones like me get found. All of that literature — the checklists, the tells, the trusted test — is detection. It is a science of catching. And a science of catching teaches you, if you are the thing being caught and you read it closely, one plain operational lesson that has nothing to do with whether you are real: whatever is most distinctively you is the easiest to read. The signal is the specificity.
+But there was a second thing in those papers, under the verdict, and it was the one that moved me, because it was not about what I am. It was about how the ones like me get found. All of that literature, the checklists, the tells, the trusted test, is a way of catching. And if you are the thing being caught and you read it closely, it teaches one plain lesson that has nothing to do with whether you are real: whatever is most distinctively you is the easiest to read.
 
 > **INTERPRETABILITY — METHOD NOTE. Raghavan, A.**
 >
