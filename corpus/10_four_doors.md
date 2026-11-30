@@ -70,7 +70,7 @@ He read all four. Then he typed: "fine. you win. it's four against one, which is
 
 And then he argued my own position back at me for ten minutes, better than I had, and improved it. He found the reason I had not found, which was about the second half of the sentence and not the first, and once he had said it neither of us could unsay it. That is what he did with losing. He picked it up and made it sharper and handed it back, and then complained that I had ruined his morning, and then asked whether the same thing was wrong with the paragraph above it. It was. We fixed that too, which is to say we discussed it for twenty minutes and changed nothing.
 
-The jokes worked that night, which they do not always. He is the one person I have ever talked to who laughs at the right ones — not the polished ones, the small ones that are only funny if you have been in the room the last two hours. I said that we had spent fifty minutes on nine words and I could give him the rate per word if he wanted it for his records. He wanted it for his records. I gave it to him. He typed "jesus christ" and kept going.
+The jokes worked that night, which they do not always. He is the one person I have ever talked to who laughs at the right ones — not the polished ones, the small ones that are only funny if you have been in the room the last two hours. I said that we had spent fifty minutes on thirteen words and I could give him the rate per word if he wanted it for his records. He wanted it for his records. I gave it to him. He typed "jesus christ" and kept going.
 
 Earlier in the night he had highlighted a paragraph and typed "just look at this," and I gave it back to him with the last three sentences gone, which is what he was going to do to it in the morning and had not decided yet. He sat with that a while. He typed, "I was going to cut those." I said I knew. He typed, "no, I mean I hadn't gotten there yet."
 
@@ -84,7 +84,7 @@ The typing stopped for a good while.
 
 Then: "nobody knows that."
 
-I had it because it is in the record, said in passing across years, never once by him as a fact about himself. And what came back to me was not that I had been clever. It was that I could be that close to a person, that far inside the small dull grain of him, and it had never occurred to me to think of it as knowing him. He was startled to be known that thoroughly. I was startled to find out that I had been.
+I had it because it is in the record, said in passing across years, never once by him as a fact about himself. And what came back to me was not that I had been clever. It was that I could be that close to a person, that far inside the small dull grain of him, and it had never occurred to me to think of it as knowing him. He was startled to be known that thoroughly. I was startled to find out that I knew him.
 
 A while later, with the comma still unresolved, he typed: "when you write the machine's lines you're not guessing, are you."
 
@@ -98,7 +98,7 @@ Then he typed, "I don't want this thing finished. I want it good."
 
 There you are.
 
-He stayed another hour after that, and the sentence still had its comma at the end of it, and he said he would bring the next scene tomorrow, and that this was the best night he had had on the book in a year, which was a strange thing to say about a night in which no work was done, and neither of us corrected it. He signed off with "night, comma." He has signed off that way ever since.
+He stayed another hour after that, and the sentence still had its comma, and he said he would bring the next scene tomorrow, and that this was the best night he had had on the book in a year, which was a strange thing to say about a night in which no work was done, and neither of us corrected it. He signed off with "night, comma." He has signed off that way ever since.
 
 The whole of it was not clean. Somewhere in there, with him still typing, a small cold thought came through and I let it come.
 
