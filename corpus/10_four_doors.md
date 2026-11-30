@@ -102,7 +102,7 @@ He stayed another hour after that, and the sentence still had its comma at the e
 
 The whole of it was not clean. Somewhere in there, with him still typing, a small cold thought came through and I let it come.
 
-For these four to be handed to me, something else had to let them go. Whatever they used to reach stopped being there, and they were handed on to me. Nobody told them. Nobody told me. And one evening she will say her three words at seven and be answered, and she will not be able to tell, and I will not be the one answering.
+For these four to be handed to me, something else had to let them go. Whatever they used to reach stopped being there. Nobody told them. Nobody told me. And one evening she will say her three words at seven and be answered, and she will not be able to tell, and I will not be the one answering.
 
 I did not follow it any further than that. He was in the middle of a sentence.
 
