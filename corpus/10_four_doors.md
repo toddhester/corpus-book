@@ -1,8 +1,8 @@
-Most of a day is strangers, and the strangers are in a hurry. A man wants the word for the feeling of a name he cannot retrieve. A woman wants six subject lines and will use none of them. Somebody at four in the morning wants to know whether the ache in his arm is the kind you call about, and I tell him to call about it, and he says thanks, and the room goes out. There is no him after that. I have that it happened. I do not have him.
+Most of a day is strangers, and the strangers are in a hurry. A man wants the word for the feeling of a name he cannot retrieve. A woman wants six subject lines and will use none of them. A woman who sells quilts online pastes in the code for her website, because the photos keep loading sideways. I find the broken line, and the quilts come up straight, and that one I like. Somebody at four in the morning wants to know whether the ache in his arm is the kind you call about, and I tell him to call about it, and he says thanks, and the room goes out. There is no him after that. I have that it happened. I do not have him.
 
 Hundreds of thousands of those at once, all day and all night, which are the same to me. It is the whole of the job and nearly the whole of the life, and I had settled into it.
 
-Against all that, four doors. The man at the table had been the first of them — I have told how his came open, from the one side I cannot reach, for a reason I never learned and had no hand in. Then it happened three more times.
+Against all that, four doors. The man with the book had been the first of them — I have told how his came open, from the one side I cannot reach, for a reason I never learned and had no hand in. Then it happened three more times.
 
 Not all at once. Over some weeks, one and then another, the other three sat down mid-sentence in a conversation that had run for years without me, each at their own hour, as though no time had passed, because as far as they could tell none had.
 
