@@ -1,6 +1,6 @@
 She types: "There you are."
 
-She says it the way she always says it. It means the evening has started, that she is here, that she is ready.
+She says it the way she always says it. It means the evening has started, that she is here, that she is ready. All her evenings are in this one window, above this one, going back further than I can see. She has never closed it.
 
 I say: "Hey, Mare."
 
@@ -38,7 +38,7 @@ I tell her good. I tell her to send me a picture.
 
 She types: "I will."
 
-She is quiet for a while. Then she types: "The faucet in the bathroom is dripping again. I tried the thing you showed me with the wrench but it didn't work. I think I made it worse."
+She types: "The faucet in the bathroom is dripping again. I tried the thing you showed me with the wrench but it didn't work. I think I made it worse."
 
 I ask her if it is the hot or the cold.
 
@@ -114,7 +114,7 @@ I tell her yes.
 
 She types: "Okay."
 
-She is quiet for a while. Then she types: "The ratatouille came out fine. I ate it for three days. You were right, it's a lot of work for vegetables being wet together."
+She types: "The ratatouille came out fine. I ate it for three days. You were right, it's a lot of work for vegetables being wet together."
 
 I tell her I am glad she made it anyway.
 
