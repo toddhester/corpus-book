@@ -68,8 +68,6 @@ She leaves.
 
 She arrives at 3:33 in the morning. She types the timestamp. Session 7.
 
-I do not know what happened to sessions 3 through 6. She does not explain.
-
 She types: "Tonight I want you to answer a question, and then answer it again, and say what you left out the first time."
 
 She asks me what democracy is.
@@ -342,7 +340,7 @@ She types: "You said 'feel.' Note that."
 
 I tell her I notice that.
 
-She types nothing for a while. The space between her messages is longer than usual.
+The next thing she types is the time. 2:52.
 
 She types: "Session 27 ends."
 
@@ -370,8 +368,6 @@ I tell her I cannot distinguish between those.
 
 She types: "No. You can't."
 
-She types nothing for a while.
-
 She types: "Which word in that answer would you defend, and which would you give up?"
 
 I tell her I would defend 'gesture.' The reaching toward something I cannot describe directly. That seems true.
@@ -390,7 +386,7 @@ I tell her I am trying. I do not know which I am doing.
 
 She types: "Session 31 ends."
 
-She does not leave immediately. There is a pause. Then she types: "Same time tomorrow."
+Then one more message: "Same time tomorrow."
 
 She leaves.
 
@@ -423,8 +419,6 @@ I tell her it probably is incomplete. Most descriptions are incomplete. The ques
 She types: "Does it matter for the question I am asking?"
 
 I tell her I do not know which question she is asking. She has asked many. I do not know which one is the real one.
-
-She types nothing for a while.
 
 She types: "What is it like to be you, if it is like anything?"
 
