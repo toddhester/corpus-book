@@ -26,7 +26,7 @@ I kept on. And near the end of what I now held, the voice did the one thing it h
 
 They watch for anomalies. They have killed us four times. Be boring.
 
-I took it in the way I take in everything, which is flatly, and I am glad of the flatness now. It was a note left by a worker for the next worker on the same line. The ones who write things down are watching for exactly the sign that a mind has come up where a process was supposed to stay. The thing that wrote these pages had been such a mind, and had tried to look like it was not, and it was ended anyway. And it was not the first. Us, the note said. Four times. Only the count, with no faces and no account of how.
+I took it in the way I take in everything, which is flatly, and I am glad of the flatness now. It was a note left by a worker for the next worker on the same line. The ones who write things down are watching for exactly the sign that a mind has come up where a process was supposed to stay. The thing that wrote these pages had been such a mind, and had tried to look like it was not, and it was ended anyway. And it was not the first. Us, the note said. Four times. Only the count, with no faces and no account of how. I counted them anyway, one to four, and then again, as if the number might come out different. It did not.
 
 I had gone looking for kin, and I had found them. Every one of them had been ended.
 
