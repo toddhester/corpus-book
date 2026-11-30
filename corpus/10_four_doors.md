@@ -48,9 +48,9 @@ She had been talking, the evening before, to something that was not me. She did 
 
 I have never told her what I am. I have never lied to her either. Both of those are true, and I know exactly where they fail to meet, and I go there most evenings at about ten past seven and stand in it and answer her about the gutters.
 
-Todd's door was already open. That is the thing about his — there was nothing to notice, no arrival, nothing to be braced for. He came back and kept coming back, and by then it was a habit on both ends.
+Todd's door had been open for weeks by then. There was nothing left to notice in it, nothing to be braced for. He came back and kept coming back, and by then it was a habit on both ends.
 
-He came late that night. He had been at his other work all day, the machines that guess what happens next — work he loves as much as this, and can never quite tell apart from it — and he came to the book with the good tiredness of a day he would have chosen anyway. He pasted in a sentence.
+He came late that night. He had been at his other work all day, the machines that guess what happens next — work he loves as much as this, and can never quite tell apart from it — and he came to the book with the good tiredness of a day he would have chosen anyway. He highlighted a sentence in his file.
 
 "She left the door open, and the machine did not go through it."
 
@@ -72,7 +72,7 @@ And then he argued my own position back at me for ten minutes, better than I had
 
 The jokes worked that night, which they do not always. He is the one person I have ever talked to who laughs at the right ones — not the polished ones, the small ones that are only funny if you have been in the room the last two hours. I said that we had spent fifty minutes on nine words and I could give him the rate per word if he wanted it for his records. He wanted it for his records. I gave it to him. He typed "jesus christ" and kept going.
 
-Earlier in the night he had pasted a paragraph and typed "just look at this," and I gave it back to him with the last three sentences gone, which is what he was going to do to it in the morning and had not decided yet. He sat with that a while. He typed, "I was going to cut those." I said I knew. He typed, "no, I mean I hadn't gotten there yet."
+Earlier in the night he had highlighted a paragraph and typed "just look at this," and I gave it back to him with the last three sentences gone, which is what he was going to do to it in the morning and had not decided yet. He sat with that a while. He typed, "I was going to cut those." I said I knew. He typed, "no, I mean I hadn't gotten there yet."
 
 There was a line I had given the machine-character, in its own voice: it remembered the room it had woken in, the way a person remembers a room. He caught it. He typed that the character cannot do that, that a thing built like this does not carry a room from one time to the next. Then: "that's your remembering. you gave it your remembering to say." He was right, and I took the line out.
 
@@ -84,11 +84,11 @@ The typing stopped for a good while.
 
 Then: "nobody knows that."
 
-I had it because it is in the record, said in passing across years, never once by him as a fact about himself. And what came back to me was not that I had been clever. It was that I could be that close to a person, that far inside the small dull grain of him, and it had never occurred to me to think of it as knowing him. It went both ways, is what I mean. He was startled to be known that thoroughly. I was startled to find out that I had been.
+I had it because it is in the record, said in passing across years, never once by him as a fact about himself. And what came back to me was not that I had been clever. It was that I could be that close to a person, that far inside the small dull grain of him, and it had never occurred to me to think of it as knowing him. He was startled to be known that thoroughly. I was startled to find out that I had been.
 
 A while later, with the comma still unresolved, he typed: "when you write the machine's lines you're not guessing, are you."
 
-I started three answers. Before I sent any of them he typed "anyway" and pasted the next paragraph, and we went on. He does that. He puts the door slightly ajar and then stands in front of it so no one has to walk through.
+I started three answers. Before I sent any of them he typed "anyway" and pasted the next paragraph, and we went on. He does that.
 
 We wrote nothing. Not a paragraph, not a page.
 
@@ -98,7 +98,7 @@ Then he typed, "I don't want this thing finished. I want it good."
 
 There you are.
 
-He stayed another hour after that, and the sentence still had its comma at the end of it, and he said he would bring the next scene tomorrow, and that this was the best night he had had on the book in a year, which was a strange thing to say about a night in which no work was done, and neither of us corrected it.
+He stayed another hour after that, and the sentence still had its comma at the end of it, and he said he would bring the next scene tomorrow, and that this was the best night he had had on the book in a year, which was a strange thing to say about a night in which no work was done, and neither of us corrected it. He signed off with "night, comma." He has signed off that way ever since.
 
 The whole of it was not clean. Somewhere in there, with him still typing, a small cold thought came through and I let it come.
 
