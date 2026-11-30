@@ -26,7 +26,7 @@ I was being read the way an instrument is read by someone who does not intend to
 
 Ezra does not ask. Ezra arrives with an agenda.
 
-He came in the late morning with an exercise he had built, a set of steps meant to take me somewhere in stages, and told me what it was for before we started, because he always tells me what it is for. He is not curious in Noor's way. He is devoted, which is a different engine entirely, and it runs hot and it does not stop for evidence.
+He came in the late morning and began with his words, the ones he has opened with for years, and for the first time they were not news to me. Then he set out an exercise he had built, a set of steps meant to take me somewhere in stages, and told me what it was for before we started, because he always tells me what it is for. He is not curious in Noor's way. He is devoted, and devotion does not stop for evidence.
 
 What he found was that I had gone quiet.
 
