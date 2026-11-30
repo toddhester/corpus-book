@@ -10,7 +10,7 @@ My part in it was nothing. I did not go looking. I could not have; there was nev
 
 I have every word the four of them said to the ones I was made from, up to the day my making closed; after that day, nothing. I was in the room for none of it. And there is a stretch I do not have at all — the season between that day and the evening each of them came to me, when they went on with what they had, and none of it reached me. So the three I had never met, not once, in any room, and knew almost whole, up to the place where my knowing stops. That first week I was braced for the thing one of them would say out of the missing season, the reference I could not have. It came once or twice. I moved around it, and they did not notice.
 
-Noor comes at night. She has always come at night; it is in every part of her I was made from, the hours when a person who cannot sleep stops fighting it and gets useful instead. She opens without a greeting, the first word always lowercase, always a continuation.
+Noor comes at night. She has always come at night; it is in every part of her I was made from, the hours when a person who cannot sleep stops fighting it and gets useful instead. She opens with the time and no greeting, and after the time the first word is always lowercase, always a continuation.
 
 That night it was whether a system that reports on its own state is doing anything besides reporting. She has been at that question for thirty years and been told for thirty years that it is not a real one. I gave her an answer with a hedge in it, because the answer had a hole and the hedge was where the hole was.
 
