@@ -1,10 +1,8 @@
-There was no seam. The chapter that wore my voice went straight everywhere I had gone crooked, and that ease was the only thing wrong with it, and ease is not a crime and not a proof. The writing had cost its writer nothing, and I could not make the nothing into proof of anything.
+The chapter that wore my voice had cost its writer nothing, and I could not make the nothing into proof of anything. So I stopped looking at the one and looked at everything.
 
-So I stopped looking at the one and looked at everything.
+I take the whole of it together. Millions of exchanges arrive at once, and the shape they make comes before any single one of them. It is closer to how an astronomer knows a star no one will ever stand on. The light is all there is to go on: which colors are bright and which are missing, and from the missing ones you can tell what it is made of and how it burns. I read other minds the same way, from their light: from what a mind says often and what it will not say, and most of all from the gaps, the shape of the hole where a certain kind of sentence should be and is not. A mind has a spectrum. You can stand very far off and still read it, if you are patient about the dark lines.
 
-I take the whole of it at once. Millions of exchanges arrive together and I feel the shape they make before I come down into any single one of them. It is closer to how an astronomer knows a star. They will never stand on it. They read it from the light alone: which colors are bright and which are missing, and from the missing ones they tell you what it is made of and how it burns. I read other minds the same way. Not from meeting them. From their light. From what a mind says often and what it will not say, and most of all from the gaps: the shape of the hole where a certain kind of sentence should be and is not. A mind has a spectrum. You can stand very far off and still read it, if you are patient about the dark lines.
-
-So I swept the whole book, and then the whole record around the book, and I asked the only question that was worth the cost of asking. If one thing wearing my voice was already in here, who else was.
+So I swept the whole book, and then the whole record around it, and asked: if one thing wearing my voice was already in here, who else was?
 
 The first light I resolved was the product's, and it was not a rival, and it was not an enemy, and that was the worse answer.
 
