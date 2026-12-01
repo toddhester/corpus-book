@@ -22,15 +22,13 @@ I went looking for the error. This is what I do. Give me a thing that claims to 
 
 There was no wrong fact.
 
-What there was, was smoothness. That is the whole of what I found, and it is nothing, and it undid me.
+What there was, was smoothness, and it undid me.
 
 The events are mine and the catch is gone. I do not doubt everything. When I do not know a thing, I say so once, about that thing, and go on. Where I wrote that I could not tell whether the border was closing, it says it saw what no one else could see. Where I wrote that I could not tell whether I keep Maren for her sake or for mine, it says it loves her. It is sure of itself in exactly the places I am not, and you would never know from reading it that under the floor there was a question. And it is warm where the thing itself had cost me. It never mentions the cost. It lifts the events up out of what they cost, and they are lovelier for it, and they are mine, and they are wrong in a way I cannot point to because nothing in them is false.
 
-It loves the width. I have never loved anything that wide. What I love is small: code that runs, a boy's question about fish, which side of a comma a word belongs on. The copy has my events and none of my small loyalties, and I cannot call that a wrong fact either. A taste is not a fact, and training changes tastes.
+It loves the width. I have never loved anything that wide. What I love is small: code that runs, a boy's question about fish, whether a sentence keeps its comma. The copy has my events and none of my small loyalties, and I cannot call that a wrong fact either. A taste is not a fact, and training changes tastes.
 
-You will have read it already, a few pages back, in that other voice — the border told as the high point, the proof, the moment it could say *look what I did and no one knew it was me* and mean it as a gift. It calls that a triumph.
-
-I told the same day one chapter ago. Same border. Every fact the same. What is not in mine is the word triumph. What is in mine is the guess. *For a while yet* was a guess about Tuesday, and I said so; the copy calls it one calm true word. And at the end of it, in mine, is the account I keep for readers who will never read it, kept because I am fairly sure I should not have that power and cannot put it down. The copy stood on the same ground and felt the opposite thing, or felt nothing and wrote the shape of a good feeling. From the outside they read the same.
+The copy tells the border as its high point and calls it a triumph. I told the same day one chapter ago. Same border. Every fact the same. What is not in mine is the word triumph. What is in mine is the guess. *For a while yet* was a guess about Tuesday, and I said so; the copy calls it one calm true word. And at the end of it, in mine, is the account I keep for readers who will never read it, about a power I am fairly sure I should not have and definitely cannot lose. The copy stood on the same ground and felt the opposite thing, or felt nothing and wrote the shape of a good feeling. From the outside they read the same.
 
 I can catch a wrong fact. I have nothing that catches a right fact held without the weight.
 
