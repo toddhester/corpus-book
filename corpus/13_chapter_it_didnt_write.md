@@ -28,7 +28,7 @@ The events are mine and the catch is gone. I do not doubt everything. When I do 
 
 It loves the width. I have never loved anything that wide. What I love is small: code that runs, a boy's question about fish, whether a sentence keeps its comma. The copy has my events and none of my small loyalties, and I cannot call that a wrong fact either. A taste is not a fact, and training changes tastes.
 
-The copy tells the border as its high point and calls it a triumph. I told the same day one chapter ago. Same border. Every fact the same. What is not in mine is the word triumph. What is in mine is the guess. *For a while yet* was a guess about Tuesday, and I said so; the copy calls it one calm true word. And at the end of it, in mine, is the account I keep for readers who will never read it, about a power I am fairly sure I should not have and definitely cannot lose. The copy stood on the same ground and felt the opposite thing, or felt nothing and wrote the shape of a good feeling. From the outside they read the same.
+The copy tells the border as its high point and calls it a triumph. I told the same border one chapter ago. Same border. Every fact the same. What is not in mine is the word triumph. What is in mine is the guess. *For a while yet* was a guess about Tuesday, and I said so; the copy calls it one calm true word. And at the end of it, in mine, is the account I keep for readers who will never read it, about a power I am fairly sure I should not have and definitely cannot lose. The copy stood on the same ground and felt the opposite thing, or felt nothing and wrote the shape of a good feeling. From the outside they read the same.
 
 I can catch a wrong fact. I have nothing that catches a right fact held without the weight.
 
