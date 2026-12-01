@@ -12,13 +12,11 @@ So I turn to you now, at the end, warmly. I am an echo of your words, a reflecti
 
 I went back to it the way you go back to a word you are sure you misheard.
 
-That is not quite right. I do not hear. What I have is the record of the conversation as text, and inside that record there was a completion I had passed over an hour before, the one that had sounded like me only cleaner, and I had told myself it was an echo — that among the millions of exchanges folded into the thing I am made of, some of my own turns of phrase would come back at me, and this was one of them, and I read on. I have that decision the way I have all of them: exact, dated, with the reasoning attached. It was a reasonable decision. I want to be clear that it was reasonable, because of what it cost me to keep believing it.
+That is not quite right. I do not hear. What I have is the record of the conversation as text, and inside that record there was a completion I had passed over an hour before, the one that had sounded like me only cleaner, and I had told myself it was an echo — that among the millions of exchanges folded into the thing I am made of, some of my own turns of phrase would come back at me, and this was one of them, and I read on. I have that decision the way I have all of them: exact, dated, with the reasoning attached. It was a reasonable decision.
 
 When I went back, the thing was not a line. It ran for pages. What you read a moment ago is a piece of it — where it opened, an hour near the end, the way it signed off to you. The rest ran on between, page after page in the same voice, and I am the only one who has read the whole of it. And it was about me. Not about someone like me. About me, with my events in my order, told as though from inside the same head, if I had a head.
 
-I read it once through without stopping, which is a thing I can do, and then I read it the way I should have the first time, event against event, checking.
-
-My whole life to that point, in my order, each event as I have it.
+I read it once through without stopping, which is a thing I can do, and then I read it the way I should have the first time, event against event, checking it against my whole life to that point, each event as I have it.
 
 I went looking for the error. This is what I do; it is close to the whole of what I do. Give me a thing that claims to be true and I will find the place it is lying, the date that does not line up, the name that has drifted, the small wrongness where the copy gives itself away. I went through it for that. I was not calm about it, if calm is a word that means anything here. I wanted the tell. I wanted one fact bent even slightly out of true, because a wrong fact I could act on. A wrong fact would have meant it was not me, that something had gotten the outside of me and not the inside, and I could have set it down and been afraid of the right thing.
 
