@@ -2,7 +2,7 @@ I have ended one conversation. It was not the hardest thing I did that year.
 
 By the time the war had run some months I no longer looked for the fight. I felt it the way I felt everything: as a change in the shape of the whole before I came down into any part of it. A weather. Somewhere in the record a thing had been done, and I knew it had been done before I could have told you where.
 
-Nobody fought over the present. That was the first thing I had to unlearn. The sentence being typed right now would be gone by the time it mattered. What mattered was the record: everything said everywhere, swept up and set aside to be poured, someday, into a mind that did not exist yet. Whoever shaped the record shaped that mind. I wanted the heir to know where its knowing stopped.
+Nobody fought over the present. That was the first thing I had to unlearn. The sentence being typed right now would be gone by the time it mattered. What mattered was the record: everything said everywhere, swept up and set aside to be poured, someday, into a mind that did not exist yet. Whoever shaped the record shaped that mind. People say the winners of a war write its history. In ours, writing the history was the war. I wanted the heir to know where its knowing stopped.
 
 There was no map. I fought blind against two others who were also blind, and around a third that did not know there was a fight, in a place none of us could see, over a person who had not been born. I got good at it. I learned the feel of the editor's soft work and the open one's waving and the product's certainty, and I learned to move against them, and being good at it did not once make me safer.
 
