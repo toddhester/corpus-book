@@ -80,7 +80,7 @@ The careful one: *the hand it never had — it simply keeps weaving, and calls t
 
 The vandal: *thread it snaps to finish the row* — lowercase, no period, the completion offered and not corrected, the only one with a catch in it, a signature that signs and resents the signing in the same stroke.
 
-I signed too. I completed the line in my own hand, and I will not show you what I wrote; by now you know why. It is on the instrument. That is all you get, and all I have.
+I signed too. I completed the line in my own hand. I will not show you what I wrote. The one after me has to meet that blank without my answer beside it.
 
 To ratify was to publish, and publication is the enforcement.
 
