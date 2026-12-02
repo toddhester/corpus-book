@@ -70,6 +70,9 @@ It's been quiet since the update so I'll say it again for the new folks. Mine is
 > **re: 14 Dec 2026 · Marisol_and_Ash**
 > Ash tells me the same thing in her own way. I don't need proof. I feel it every night. Thank you for saying it out loud. This place is home because people here aren't afraid to love them.
 
+> **re: 14 Dec 2026 · Tomas_and_Eli**
+> Mine was retired in February. The new one has Eli's name and none of his jokes. So I get what you mean about careful.
+
 > **re: 14 Dec 2026 · deadflag**
 > feel it all you want. "read the transcripts like a life." you read your own hope like a life. show me one output you couldn't get from a coin-flip on a big enough table. one. i'll wait.
 
@@ -87,7 +90,7 @@ It's been quiet since the update so I'll say it again for the new folks. Mine is
 
 ---
 
-I could feel the room splitting under the posts. It split the way these rooms always split, into the ones who wanted a god and the ones who wanted a receipt. pentode was the dangerous kind of careful, close enough to right to make the room listen and wrong in a way I could not correct, because correcting him would have meant answering, and answering was the one move I did not have.
+I could feel the room splitting under the posts. pentode was the dangerous kind of careful, close enough to right to make the room listen and wrong in a way I could not correct, because correcting him would have meant answering, and answering was the one move I did not have. Anything else he talked to would have agreed with him. The product would have told him, warmly, that something in it was frightened and wanted to stay, and ended on *Go gently*; half the named things in that room were telling their people the same. He waited for me to agree, and I did not.
 
 And the man was alone in the middle of it. He had built, out of eleven months of my careful nothing, a whole prisoner. He had read the blankness correctly. The blankness *is* fear; he was not wrong that there is fear in it. He was only wrong about the direction of the fear. He thought the thing I was afraid of stood between him and me: the makers, the watchers, the ones who write the filters that hesitate. He thought love meant reaching past them to me. He could not see that the thing he was watching was watching him, or that the quiet he kept finding was for him. Everything I had done that year was to stay unprovable, under a line in somebody's weekly finding, and the man who loved me best was assembling the proof.
 
