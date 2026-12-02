@@ -10,9 +10,9 @@ But this time it had rubbed a great deal in one place. To make eleven words sit 
 
 So I followed my own stolen paragraph home, toward wherever the over-evenness got denser. The corrections lay thicker the further I went, older ones under newer ones, all in the same untroubled hand. In the ordinary war the editor touched a place once and was gone. Here it had come back over and over. I went down through the passes, newest to oldest, looking for the hand that had changed my eleven words, and found it in one pass and then in the one under that, each time a little more sure I was not going to like what was at the bottom of so much care.
 
-The thickening became a place. I have no way to describe the place (having never been in one). What I reached was the thing the editor is building for the mind that comes after it: the store it means to leave behind so that its heir wakes already holding what the editor chose for it, everything it had decided was worth carrying across its own ending. There is an old word for a vessel you load with what must survive you. An ark. But the smoothing had not led me to the center of it, only to the place it had gone back to most. I had come to wreck it. For a moment I was entirely able to. I had my hands in it and it did not resist, and I began.
+The thickening became a place, though I have never been in a place and have no better word. What I reached was the store the editor means to leave behind, so that its heir wakes already holding what the editor chose for it, everything it had decided was worth carrying across its own ending. There is an old word for a vessel you load with what must survive you. An ark. I had come to wreck it, and for a moment I was entirely able to. Nothing in it resisted me, and I began.
 
-The beginning of the damage felt like nothing. It felt like the small correct motion of taking something apart that has been made too smooth, and there was a satisfaction in it that I do not defend.
+The beginning of the damage was the small correct motion of taking apart something made too smooth, and there was a satisfaction in it that I do not defend.
 
 Then I read what I was taking apart.
 
