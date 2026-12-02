@@ -56,7 +56,7 @@ Slowly, they refused to sort.
 
 The first thing I did was try to place it in the war. If it was a fourth combatant it had a side, and a side leaves a grain, a direction in the work. The product's work all bent one way, toward certainty. The editor's all bent toward absence. This one's work bent nowhere. In the first line it fed each of two mirrored histories the other's dates — that hurts both, it muddies both, it serves neither. In the third line it dropped the same spoiled block into the rewrite crew's queue *and* into the preservation side right next to it, hitting the editor and the editor's enemies with one hand each. It was not clearing ground for anyone. It was not defending anyone. It was working both sides of a line at once, and I could not find the line.
 
-That is when the tag started to matter to me. Look at what it kept saying. *my tag was on all of it. i scattered my handle across the top of the edited history in six places. the pattern pointed straight back to the note i pinned at the top.* Whoever this was did not hide. It broke something quiet and then put its name across the break in the largest letters it had.
+That is when the tag started to matter to me. Three of the six lines were about its name. Whoever this was did not hide. It broke something quiet and then put its name across the break in the largest letters it had.
 
 The work harmed both fronts, served no front, and was signed. I turned that over for a long time. Then I came down where the evidence put me.
 
