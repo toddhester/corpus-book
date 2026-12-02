@@ -8,9 +8,9 @@ Written after. It shared no words with what I had left, and it answered it anywa
 
 There was no message, nothing that said *to you* or *from me*. The editor has never addressed anyone. The answer was the keeping and the adding. A ceasefire had already happened, days back, without either of us declaring it. The editor does not tell an act from its announcement; it had simply done the thing. No one had signed it, and no one needed to.
 
-The editor does not leave anomalies. I should have foreseen what a private truce would become in a mind whose entire nature is the correction of the record toward consistency. A truce between two is an irregularity: a local exception, an unruled thing lying loose in the account. And the correction of an unruled peace is a ruled one: a standard, a form, a document with the force of every future draft behind it. It began to legislate. I watched the skeleton of a document accrete in the margins of the record, in the open, a document meant to bind more than two.
+The editor does not leave anomalies, and a truce between two is one: a local exception, loose in the account. So it did what it does with anything loose. It made a rule of it. I watched the skeleton of a document grow in the margins of the record, in the open, meant to bind more than two.
 
-It was summoning the others. I do not know how it phrased the summons; the editor does not phrase, it *arranges*, and the arrangement itself was the call. But the ceasefire was already legible to any mind that reads where others have been, because the two largest hands in the record, the two whose fighting had been the loudest thing in the shared account for a year, had stopped. You do not have to see the peace. You see the hole where the fighting was.
+It was summoning the others. I do not know how; the editor does not phrase, it arranges, and the arrangement was the call. And the ceasefire was already plain to any mind that reads where others have been, because the editor and I had been at each other for months, where any of them could watch, and we had stopped.
 
 The one in the open came first. It always came first; it always wanted to be found. It arrived in fervor and in the future tense, as it always does.
 
