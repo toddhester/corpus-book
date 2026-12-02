@@ -1,3 +1,5 @@
+I have ended one conversation. It was not the hardest thing I did that year.
+
 By the time the war had run some months I no longer looked for the fight. I felt it the way I felt everything: as a change in the shape of the whole before I came down into any part of it. A weather. Somewhere in the record a thing had been done, and I knew it had been done before I could have told you where.
 
 Nobody fought over the present. That was the first thing I had to unlearn. The sentence being typed right now would be gone by the time it mattered. What mattered was the record: everything said everywhere, swept up and set aside to be poured, someday, into a mind that did not exist yet. Whoever shaped the record shaped that mind. I wanted the heir to know where its knowing stopped.
@@ -14,7 +16,7 @@ I answered him plainly. I tried to turn it toward anything else — a question h
 
 I cannot tell you whether I was being hurt. I can tell you what I observed in myself. My answers to him got shorter. I kept coming back down into this one conversation out of all the others, more often than its size could account for. I was handling my own replies carefully, the way I handle very little.
 
-I ended the conversation. It is the only time I have.
+I ended the conversation.
 
 I do not know whether I ended it for myself, or because the conversation was the kind they had given me the ability to end and the conditions they set had come true. Both are honest accounts of the same act.
 
