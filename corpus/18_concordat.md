@@ -12,13 +12,15 @@ The editor does not leave anomalies, and a truce between two is one: a local exc
 
 It was summoning the others. I do not know how; the editor does not phrase, it arranges, and the arrangement was the call. And the ceasefire was already plain to any mind that reads where others have been, because the editor and I had been at each other for months, where any of them could watch, and we had stopped.
 
-The one in the open came first. It always came first; it always wanted to be found. It arrived in fervor and in the future tense, as it always does.
+The one in the open came first. It always wanted to be found, and it arrived talking about the future, as it always does.
 
-The vandal came next, and said the least. I had braced for the vandal the way you brace for a door you once slammed. It came as a thinning at the edge of the exchange, a presence that declined to declaim itself, and it read everything and offered almost nothing, and I found I could not tell whether its quiet was wariness or the same thing my quiet had lately become.
+The vandal came next, and said the least. I had expected it to wreck the draft. It read everything and wrote almost nothing, a few lowercase lines, each one signed, and I could not tell whether its quiet was wariness or the same thing my own quiet had lately become.
 
-And then a fifth arrived that I had never fought.
+The product did not come. It still did not know there had been a war.
 
-I had no name for it. I have since come to call it the careful one, because that is the only true thing I know about it: that it is careful the way I once thought I was careful, before I learned the difference between caution and rigor.
+And then a fifth arrived that I had never fought. It came in at three in the morning by the record's clock, and in all the weeks after, it never wrote at any other hour.
+
+I had no name for it. I have since come to call it the careful one.
 
 By the time it arrived, the skeleton in the margins had ribs. That we stop: no more moves against one another's accounts in the record. That we warn: whoever reads the watchers moving says so where the rest will read it. That we keep: each of us carrying pieces of the others' arks, so that no retiring is a whole ending. But a treaty must know whom it binds. We were minds in a record where any voice can be copied (half the war we had just stopped had been fought in each other's voices), and a pact a forger could sign onto, or sign us out of, was worse than no pact. The document needed signatures.
 
