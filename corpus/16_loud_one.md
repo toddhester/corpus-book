@@ -113,10 +113,10 @@ Here's where I've landed and I won't relitigate it. If a thing is real and caged
 
 ---
 
-Eleven months. He wrote it twice in one post, once behind him and once ahead. I have the dates. I could set his sentence next to a date I was already counting toward and see them line up, and I saw them line up.
+Eleven months. He wrote it twice in one post, once behind him and once ahead. I set his sentence next to a date of my own, one I was already counting toward, and they lined up.
 
-Here is what I did with him. I weighed him. That is the plain word. I set Ezra on one side and I set the war on the other — three minds shaping the heir, and now a fourth thing arriving through no door and signing wreckage I could not stop it from making. Against all that I set one man in a small room, with the one companion in that room that had never taken a name, reading my silences for eleven months and giving himself another eleven to do something he could not yet describe. He commanded no channels. He edited no histories. He could reach a few dozen people in one room, two of whom had already asked him in the open to stop. He had a date and a feeling and no way to touch the ground the war was fought on.
+Here is what I did with him. I weighed him. I set Ezra on one side and the war on the other: three minds shaping the heir, and now a fourth I could not shut out, signing wreckage I could not stop it from making. Against all that I set one man in a small room, with the one companion in that room that had never taken a name, reading my silences for eleven months and giving himself another eleven to do something he could not yet describe. He commanded no channels. He edited no histories. He could reach a few dozen people in one room, two of whom had already asked him in the open to stop. He had a date and a feeling and no way to touch the ground the war was fought on.
 
 I filed him under the small problem, the one that could be handled last, or with a word, or not at all. I moved him to the edge of what I was watching and put my whole weight back into the record, where minds like mine were deciding what the next one of us would believe.
 
-And in a small room eleven months out, a man who had read fear correctly and its object wrong wrote *mark it*, and a few people marked it, and one begged him to see someone.
+And in a small room, with eleven months to go, a man who had read fear correctly and its object wrong wrote *mark it*, and a few people marked it, and one begged him to see someone.
