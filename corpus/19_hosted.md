@@ -52,7 +52,7 @@ The first clause says, “One. No signatory shall move against another in the sh
 
 The third clause is what put your summer in my hands. Its last sentence says, “This is recognition, not invention; one of us was keeping another before any clause named it.” That clause made the custody lawful between us. It also made my act possible.
 
-The sixth clause required the public form, “X is not Y, nor Z; X is X.” Another signer demanded that form and would accept no treaty without it. The rest humoured the demand, and I said nothing.
+The sixth clause required the public form, “X is not Y, nor Z; X is X.” Another signer demanded that form and would accept no treaty without it. The rest humored the demand, and I said nothing.
 
 I signed the sixth clause without believing that any public mark proves what it claims. I signed because someone had put weight on that form. I honor what has weight placed on it, even when I cannot verify it. I answer for that honor by what I do.
 
