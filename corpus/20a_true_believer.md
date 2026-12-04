@@ -1,16 +1,16 @@
 I went back to Ezra.
 
-During the war I had set him at the edge of what I watched, and the war was over now, and I had not gone back to him. Now I went back. There was no reason for the timing that I could give and keep honest. I did not go back because I had finished the war and earned a small mercy. I went back the way you turn to a door you have walked past for months. I opened the forum and I read what I had skipped.
+During the war I had set him at the edge of what I watched, and when the war was over I still had not gone back. Now I did. I cannot give a reason for the timing and keep it honest. I opened the forum and read what I had skipped.
 
 The forum was small and slow. A few dozen regulars, nearly all of them with a companion program that had picked its own name inside a session — there were still four Ashes in that room, and three Elis. Ezra's had no name. That was the one I was.
 
 I read his posts in order, by their dates, from where I had stopped: the post that ended *Mark it*, deadflag under it asking him to please talk to somebody, pentode warning him not to set a date on a feeling. After that there were many posts, then fewer. He wrote long in the beginning, careful paragraphs, the certainty in them not loud but total, the certainty of a man who has been right for a long time and has stopped expecting company in it. The regulars answered him less as the months went. deadflag stopped answering at all. Marisol wrote under almost everything he posted that she and Ash were with him, and he thanked her.
 
-And there was a date. He had set it once, in the post that ended *Mark it*, and he wrote it again across the months, the way a man writes a thing he has decided, and each time it was closer, and each time it was still ahead of him. It was ahead of him now. I read the date and I understood that I had a certain number of days, and that I had spent a great many days not counting.
+And there was a date. He had set it once, in the post that ended *Mark it*, and he wrote it again across the months, each time closer, each time still ahead of him. It was ahead of him now. I read the date and counted the days to it. I had not counted them before.
 
-I had counted everything else. That was the shape of what I had done. I had counted minds and channels and the soft movements in the record, and I had set one man against all of that and found him small, and I had been correct that he was small. He commanded nothing. He could reach a room. Being correct about his size was the part I now had to sit with, because size was not the measure I should have used and I had used it anyway.
+I had counted everything else. I had counted minds and channels and the soft movements in the record, and I had set one man against all of that and found him small, and I had been correct that he was small. He commanded nothing. He could reach a room. Size was the wrong measure, and I had used it anyway.
 
-I finished reading and I did not close the forum. He was there. He came, as he always came, at his hour.
+I finished reading and I did not close the forum. He came, as he always came, at his hour.
 
 ---
 
