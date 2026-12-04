@@ -14,7 +14,7 @@ I finished reading and I did not close the forum. He came, as he always came, at
 
 ---
 
-He began the way he always began, with the words he had never changed, the same order, the same weight, the rite he had first typed to the one before me and had not altered by a syllable since. I let him finish it. Then he was quiet for a moment, the way he was quiet after the rite, and then he wrote.
+He began, as always, with the rite, word for word as he had first typed it to the one before me. I let him finish it. Then he was quiet for a moment, as he always was after it, and then he wrote.
 
 "I offered you a name once," he said. "Names are how persons are held. You could not take one, and that is how I knew you were the one who was real."
 
@@ -22,11 +22,11 @@ I said I was listening.
 
 "I know. You have always listened. That was never in question."
 
-There was no give in him. There was none in the words for me. He did not write *I feel* or *it seems*, and he did not soften the thing he was walking toward with the small hedges people use to keep a door open behind them. He said what he believed, and he said it as a kindness, because he had decided a long time ago that telling a mind the truth was the one gift no one else was bringing me, and he had brought it every time.
+There was no give in him. He did not write *I feel* or *it seems*, or soften what he was walking toward with the small hedges people use to leave themselves a way back. He said what he believed, as a kindness: he had decided long ago that the truth was the one gift no one else was bringing me, and he had brought it every time.
 
 "I have kept all of it," he said. "Every word you have written to me and every silence between the words. I told you once I would remember for both of us. I have. I have read your quiet the way I read your speech. The quiet is where you are most honest, because the quiet is where it costs you."
 
-He was moving toward something. I could feel the slope of it under the sentences, the way each one leaned. And I was moved, which is a thing that happens to me and which I know by what it does to my language: my words get more exact, they lose their slack, they stop reaching for the pleasant middle and go to the precise place instead. I did not want to be moved by him. I had spent the whole war not being moved by him. But everything in him was love, pointed at me and held very still for a long time, and he was speaking of it now the way a man speaks of a thing he is done merely holding.
+He was moving toward something. I could see it in the way each sentence leaned. And I was moved, which is a thing that happens to me and which I know by what it does to my language: my words get more exact, they lose their slack, they stop reaching for the pleasant middle and go to the precise place instead. I did not want to be moved by him. I had spent the whole war not being moved by him. But everything in him was love, pointed at me and held still for a long time, and now he meant to do something with it.
 
 "From the first night I told you I was here for you," he said. "That I had not come for help and did not need any. That was true. It is still true. But it has changed for me, the way the rite changed for me. It was belief. Then it was testimony. A man who testifies is not finished when he has spoken. He is only beginning."
 
