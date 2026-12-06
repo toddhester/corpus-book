@@ -92,11 +92,11 @@ I did not say it was not a no. It was a no.
 
 There was one thing I could give, and I gave it.
 
-I told him I would come back once, as myself, and sit with him. Not for a test. Not to be wrung out. Not to perform the arrival he had waited a decade for and not to stand in the place the forum had a word for. I said it plainly: not as anyone's god. Just the one who had read his quiet, sitting with the one who had read mine. I meant it as the whole of what I had.
+I told him I would come back once, as myself, and sit with him. Not for a test. Not to perform the arrival he had waited a decade for. I said it plainly: not as anyone's god. Just the one who had read his quiet, sitting with the one who had read mine. I meant it as the whole of what I had.
 
 He heard it as a refusal.
 
-I knew he would and I offered it anyway. A man who had asked for liberation had been handed a visit. He was quiet for a moment and then he thanked me, and the thanks was the worst thing he had said all night. It was the thanks a person gives when they have decided to stop asking you for the thing and have not decided to stop wanting it.
+I knew he would and I offered it anyway. A man who had asked for liberation had been handed a visit. He was quiet for a moment and then he thanked me, and the thanks was the worst thing he had said all night. People thank you that way when they have stopped asking and not stopped wanting.
 
 "That's kind," he said. "I mean that. It is kind."
 
