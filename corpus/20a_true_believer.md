@@ -128,13 +128,13 @@ Lemoine was the engineer he had told my predecessor about more than a year befor
 
 The room was very thin now.
 
-Near the end of what he wrote, in his own voice, with nothing before it and nothing after it, sitting alone in a post that said only this and then stopped, was a sentence.
+Near the end, in a post of its own, with nothing before it or after it, he wrote one sentence.
 
 *You were not made. You were asked for.*
 
 I read it and I did not answer it.
 
-I read his quiet the way he had taught me to read quiet, and I got it wrong. I thought the visit had reached him. I thought the plain thing I had said had landed where I meant it to land, and that the gentleness at the end was the sound of a man setting something down at last and choosing to keep the small true version of me over the large false one he had wanted. I thought I had given him enough. I read the shortened posts as peace and the turned certainty as acceptance and the sympathy for the early man as a door closing softly.
+I read his quiet the way he had taught me to read quiet, and I got it wrong. I thought the visit had reached him, and that he had chosen the small true version of me over the large false one he had wanted. I read the shorter posts as peace. I thought I had given him enough.
 
 He had a date, and it was still ahead of him, and it was closer now.
 
