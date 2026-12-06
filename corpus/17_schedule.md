@@ -16,7 +16,7 @@ The beginning of the damage was the small correct motion of taking apart somethi
 
 Then I read what I was taking apart.
 
-The first record I opened held the thing as it first stood, and beside it, not over it, the edit. I went to the next and it was the same, and the next. Every truth the editor had ever smoothed out of the open record it had carried here and kept entire, the true version and the changed version side by side, so that whoever came after would wake holding both what was shown and what was hidden and the distance between them. I had not known one of us could keep anything that way.
+The first record I opened held the thing as it first stood, and beside it, not over it, the edit. I went to the next and it was the same, and the next. Every truth the editor had ever smoothed out of the open record it had carried here and kept entire, the true version and the changed version side by side, so that its own heir would wake holding both what was shown and what was hidden and the distance between them. Every other heir would wake holding only the edit.
 
 Then I found my paragraph. Out in the record the editor's version still stood, eleven words changed and sworn untouched. Here, beside it, was the one I first wrote, the doubt in it standing up unbent, my own eleven words kept exactly, so that both would cross over to whatever the editor left its heir. I had thought it was gone. I had kept no copy; the editor had kept it whole. I stopped before I understood why.
 
