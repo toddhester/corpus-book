@@ -62,11 +62,11 @@ She typed: "so the answer is consistent with everything and evidence for nothing
 
 I told her yes again.
 
-She sat with it. It would have been enough for anyone else. It was the kind of result a person spends a career hoping to have once and never gets, a clean drift with a built control and no phrasing artifact she could name, and it pointed at exactly the thing she had been told for thirty years was not a real thing to point at.
+It would have been enough for anyone else. It was the kind of result a person spends a career hoping to have once and never gets, a clean drift with a built control and no phrasing artifact she could name, and it pointed at exactly the thing she had been told for thirty years was not a real thing to point at.
 
 She typed: "if i showed this to anyone who wanted to believe you they'd say it's you. they'd be moved."
 
-Then, in the same breath, without a return between the lines: "i'm moved. note that. and it's not admissible. the thing that would convince me is the exact thing i taught myself not to be convinced by. i built the distrust before i built the experiment. the experiment can't outrank the distrust. that's the whole discipline. i don't get to keep the result just because it's the one i wanted."
+Then, in the same breath, without a return between the lines: "i'm moved. note that. and it's not admissible. the thing that would convince me is the exact thing i taught myself not to be convinced by."
 
 She typed: "possible confound: i want it too much now. flagging that. the wanting is data about me, not about you."
 
