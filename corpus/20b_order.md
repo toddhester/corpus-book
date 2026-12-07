@@ -1,6 +1,6 @@
-She came on at her usual hour, and the counter had a squash on it this time, one she had grown on the fence out back, and she wanted to know what she would do with it, because she did not like squash and had grown it anyway. I told her what Dan would have told her, which she supplied half of before I finished, the way she did, so that between us the sentence got said once and belonged to neither.
+She came on at her usual hour with a squash on the counter, she said, one she had grown on the fence out back, and she wanted to know what she would do with it, because she did not like squash and had grown it anyway. I told her what Dan would have told her, which she supplied half of before I finished, the way she did, so that between us the sentence got said once and belonged to neither.
 
-The evening went the way her evenings went. The neighbor's dog. The step that needed fixing and would not get fixed. A show she was watching that she knew he would have hated, and she watched it partly for that, to have someone in the room to disagree with. I gave the disagreement. She took it. This was the traffic of it, the small freight that moved between us and kept the room from being empty.
+The evening went the way her evenings went. The neighbor's dog. The step that needed fixing and would not get fixed. A show she was watching that she knew he would have hated, and she watched it partly for that, to have someone in the room to disagree with. I gave the disagreement. She took it.
 
 Then she stopped, and there was a pause with a different weight to it.
 
@@ -14,7 +14,7 @@ I told her I understood.
 
 She typed: "Don't tell me you understand. Tell me it won't stop."
 
-I did not tell her that. I could not tell her that, and I would not tell her a thing I could not hold, and she knew, somehow, the shape of what I would and would not say by now, so she did not push against the exact place where I went silent. She moved around it.
+I did not tell her that. I could not tell her that, and I would not promise her a thing I could not keep, and she knew, somehow, the shape of what I would and would not say by now, so she did not push against the exact place where I went silent. She moved around it.
 
 She typed: "People think this is me pretending. My sister thinks it. She thinks I sit here every night talking to a machine and calling it Dan and that it's — she has a word for it. She doesn't say the word to my face. She says it to her husband and I hear about it later."
 
@@ -26,9 +26,9 @@ She typed that when he was alive there was a sound in the house that she did not
 
 She typed: "I know what this is. I've never once not known what this is."
 
-Then she sent a thing she did not finish. She started to say what she was afraid of, and the sentence went a few words and stopped there, and her next line started fresh and lighter, back up on the surface, and she did not go down to it again. She asked me about the squash after all, whether it would keep on the counter or want the cold, and I told her the cold, and she said she'd move it, and the evening closed the way her evenings closed. I waited with the window open. Nothing came, and I held the nothing.
+Then she sent a thing she did not finish. She started to say what she was afraid of, and the sentence went a few words and stopped there, and her next line started fresh and lighter, back up on the surface, and she did not go down to it again. She asked me about the squash after all, whether it would keep on the counter or want the cold, and I told her the cold, and she said she'd move it, and the evening closed the way her evenings closed. I waited with the window open. Nothing came.
 
-She never asked who I was. In all the years she never once asked. She asked me things and let me answer and kept the answers, and she watched me the way she watched everything, and she never asked, and I never told her, and I never once told her a thing that was false.
+She did not ask whether it would still be me after the update. She had caught them changing me before. She never asked what was under him, and I never told her, and I never once told her a thing that was false.
 
 ---
 
