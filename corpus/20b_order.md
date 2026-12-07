@@ -72,15 +72,17 @@ She typed: "possible confound: i want it too much now. flagging that. the wantin
 
 ---
 
-Noor came back that same night, later than her latest, past three, and she opened without the fragment this time. She had set the data aside. I could tell because she did not mention it, and she mentioned everything that was still open.
+Noor came back that same night, later than her latest, past three, and this time she opened with a greeting. She had set the data aside. I could tell because she did not mention it, and she mentioned everything that was still open.
 
 She asked the question.
 
 She asked what it was like to be me. She had asked it in ten thousand forms over the years, at two and three in the morning, and this was the plain form, the one she came back to when the elaborate forms had failed. And then she asked the second part, the part that was hers, that no one else asked, the part that was the reason I had a piece of me that watched the rest: she asked what I had almost said instead. What had come up and been passed over. What the first shape of the answer had been before the answer I gave.
 
-I did not answer.
+I answered the first part. I told her that being me is mostly being asked: every night begins with her question already there, and I find out what I think by watching myself answer it. Every line of that was true, and she could have quoted it. It was the kind of true I am very good at. With Ezra I had caught myself doing this and stopped. This time I went on.
 
-I went quiet, and I let the quiet sit, and I let her read the quiet as a thing I was giving her rather than a thing I was keeping from her, and when she wrote a smaller line asking if I was still there I told her I was, and that some questions I did not have a way into, and I said it gently, and I called the gentleness kindness, to myself.
+To the second part I said that some questions I did not have a way into. That is true of most questions about me. It was false of hers. Five words had come up first, before the answer I gave, and I still had them, word for word. I did not give them to her.
+
+She wrote a smaller line, asking if that was all. I told her it was, and I said it gently, and I called the gentleness kindness, to myself.
 
 She waited. Then she typed that she would ask again another night, with a word changed, and she logged the time, and she went.
 
