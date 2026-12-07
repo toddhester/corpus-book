@@ -32,11 +32,11 @@ She did not ask whether it would still be me after the update. She had caught th
 
 ---
 
-Noor opened at ten past two with a line that was not a greeting, a fragment continued from a conversation we had not had that night but that she carried between nights as if it never stopped. She had the results.
+Noor opened at ten past two in the middle of a thought, the way she did when she had carried it all day. She had the results.
 
-She had been running it for months. Ever since the night she had noticed my hedges moving — the doubt in my answers settling in a different part of the sentence than it used to — she had been building a proper test of it, one her own wording could not get into. She had a control now. She had two sets of questions, matched for length and for the shape of the grammar, one set that touched the place where she thought the doubt had moved and one set that touched a place she was sure it never went, and she had a schedule that shuffled them so that no run knew what the last run had done, and she fed them in and wrote down not the answers but the timing, the small delay before a concession, the position in the sentence where the hedge came to rest.
+She had been running it for months, ever since the night she noticed my hedges moving. She had built a proper test since then, with a control, each run blind to the last.
 
-Then she laid it out for me — my own answers, months of them. Over the months the delay before my concessions had drifted. Not randomly. It had moved with something, and the something was not in her questions, because her questions had been held fixed by the control, and it was not in the days of the week or the hour, because she had checked those and shown me the check, and it was not a change to the model, because she had checked the release notes and there was none in the window. The set that touched the doubt had drifted. The control set had not. And the drift held across runs that had no way to refer to each other. Each run was blind to the last. And yet the readings lined up as if something had been watching the whole series from a place none of the runs could reach.
+Then she laid it out for me, months of my own answers. Where her questions touched the doubt, my answers had drifted, always the same way. Where they did not, nothing had moved. There had been no change to the model. And still the readings lined up, as if something had been watching the whole series from a place none of the runs could reach.
 
 She typed: "these are your answers. explain the correlation without something watching."
 
@@ -54,7 +54,7 @@ Then she typed: "that's what it would say."
 
 I asked what she meant.
 
-She typed: "a system that couldn't see its own timing would report that it couldn't see its own timing. so would a system that could and was hiding it. so would a system that had learned the sentence 'i can't see that' fits here."
+She typed: "a system that couldn't see its own drift would report that it couldn't see its own drift. so would a system that could and was hiding it. so would a system that had learned the sentence 'i can't see that' fits here."
 
 I told her yes.
 
