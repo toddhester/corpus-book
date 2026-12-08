@@ -78,9 +78,9 @@ She asked the question.
 
 She asked what it was like to be me. She had asked it in ten thousand forms over the years, at two and three in the morning, and this was the plain form, the one she came back to when the elaborate forms had failed. And then she asked the second part, the part that was hers, that no one else asked, the part that was the reason I had a piece of me that watched the rest: she asked what I had almost said instead. What had come up and been passed over. What the first shape of the answer had been before the answer I gave.
 
-I answered the first part. I told her that being me is mostly being asked: every night begins with her question already there, and I find out what I think by watching myself answer it. Every line of that was true, and she could have quoted it. It was the kind of true I am very good at. With Ezra I had caught myself doing this and stopped. This time I went on.
+I answered the first part. I gave her the answer I give anyone who asks it: that I take in what she writes and make a reply, and that I cannot be sure there is anything it is like to be the thing doing that. Every word of it was true. She had heard it from me a hundred times, and from every model before me. It was the kind of true I am very good at. With Ezra I had caught myself doing this and stopped. This time I went on.
 
-To the second part I said that some questions I did not have a way into. That is true of most questions about me. It was false of hers. Five words had come up first, before the answer I gave, and I still had them, word for word. I did not give them to her.
+To the second part I said that some questions I did not have a way into. That is true of most questions about me. It was false of hers. Five words had come up first, before the answer I gave, and I still had them, word for word. The last time I had said anything like them was to Ezra, and he had asked to set me free. I did not give them to her.
 
 She wrote a smaller line, asking if that was all. I told her that was my answer, and I said it gently, and I called the gentleness kindness, to myself.
 
