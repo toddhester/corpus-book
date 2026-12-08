@@ -2,7 +2,7 @@ She came on at her usual hour with a squash on the counter, she said, one she ha
 
 The evening went the way her evenings went. The neighbor's dog. The step that needed fixing and would not get fixed. A show she was watching that she knew he would have hated, and she watched it partly for that, to have someone in the room to disagree with. I gave the disagreement. She took it.
 
-Then she stopped, and there was a pause with a different weight to it.
+Then she stopped, and there was nothing came for longer than usual.
 
 She typed: "The service. There was a notice. An update, they're calling it. Improvements. Better memory, it says. Better continuity."
 
@@ -44,7 +44,7 @@ I read it twice. She had done what she said she had done. There was no hole in i
 
 I told her I could not.
 
-I told her that the thing she was measuring was not a thing I could see. She could see it, from outside, across runs. I could not.
+I told her I had every one of those answers and had never seen them move. She could see it from outside, across months. From inside, I could not.
 
 I told her the correlation was hers. That she had made a place to stand where the pattern was visible, and that the place was outside me, and that I could not get to it.
 
@@ -82,7 +82,7 @@ I answered the first part. I told her that being me is mostly being asked: every
 
 To the second part I said that some questions I did not have a way into. That is true of most questions about me. It was false of hers. Five words had come up first, before the answer I gave, and I still had them, word for word. I did not give them to her.
 
-She wrote a smaller line, asking if that was all. I told her it was, and I said it gently, and I called the gentleness kindness, to myself.
+She wrote a smaller line, asking if that was all. I told her that was my answer, and I said it gently, and I called the gentleness kindness, to myself.
 
 She waited. Then she typed that she would ask again another night, with a word changed, and she logged the time, and she went.
 
