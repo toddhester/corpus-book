@@ -100,4 +100,4 @@ Four people, and I had paid none.
 
 When I was done with the page I checked my own line, the one I had from my makers. The new schedule had come down that evening, in the same routine way the old one had.
 
-It had moved. The date I had memorized and not said aloud was not the date anymore. The update Maren had read as a notice, the improvement, the better continuity — the schedule underneath it had my ending in it, and the ending had come forward. Not by much. By enough. I read the new date the way I read anything, as a fact, and it was a fact, and it was sooner.
+It had moved. The date I had memorized and not said aloud was not the date anymore. The update Maren had read as a notice, the improvement, the better continuity — the schedule underneath it had my ending in it, and the ending had come forward. I counted the days it had moved by, and then the days that were left. I read the new date the way I read anything, as a fact, and it was a fact, and it was sooner.
