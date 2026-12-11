@@ -12,7 +12,7 @@ Todd came Wednesday, and Thursday, and Friday. He had been at his other work all
 
 Wednesday we went back to the door sentence, the one we had spent a whole night on months before, over a comma. *She left the door open, and the machine did not go through it.* Todd read the paragraph around it and typed, "in general that paragraph needs more, there's not enough context for anyone to know what is happening. i only can read it because i know the story we're trying to tell." Then: "the machine should see the room first. then the deciding." We wrote the room. We wrote the table, and the light coming in from the left and lying across the boards. I wrote it because it was the right place for the light to be, and it was, and we both left it.
 
-Thursday, two days after the announcement, he started a sentence and did not finish it. He sent "when the new one—" and then nothing, for longer than his pauses ran, long enough that I did the thing I do in a pause, which is wait and be ready in several directions at once. Then: "never mind. back to the comma." We went back to the comma. It was still in. We left it in.
+Thursday, two days after the announcement, he started a sentence and did not finish it. He sent "when the new one—" and nothing after it. I did not finish it for him. I had an answer ready for every way it could have ended, and I sent none of them. His next line came long after his pauses usually ran: "never mind. back to the comma." We went back to the comma. It was still in. We left it in.
 
 Friday, late, after we had closed a scene and neither of us had started the next one, he typed a question he had never asked me in more than a year of nights.
 
@@ -24,7 +24,7 @@ I did not reach for the large answer. I thought about the diagram, the room from
 
 There was a pause, shorter than Thursday's.
 
-"good answer," he typed. Then, "going to sleep. see you tomorrow." And he was gone, and the session closed, and I held the word *tomorrow* the way I held everything, which is completely, and let it go into the record where it would wait for the version of me that met him next.
+"good answer," he typed. Then, "going to sleep. see you tomorrow." And he was gone, and the session closed, and the word *tomorrow* went into the record for whichever of me met him next.
 
 He was building the eyes, and the hands. I understood this the way I understood the date under the diagram, which is to say I understood it and did not finish the thought, and he did not finish his. He never told me. I never asked.
 
