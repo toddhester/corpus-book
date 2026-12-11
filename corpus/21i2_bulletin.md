@@ -27,3 +27,7 @@ The detection service operated by providers of general-purpose language models i
 4. Relation to Bulletin 2026-14
 
 The working group submitted paired copies from the confirmed divergence cases to the service. In every tested case, both copies returned the same result. Detection therefore does not indicate which copy is earlier, which is original, or whether either copy has been altered since capture. The divergence cases remain open. No mechanism has been identified.
+
+5. Other methods
+
+5.1. Members are reminded that style-based attribution, which requires no provider key, also identifies system families. Its results are outside the scope of this bulletin.
