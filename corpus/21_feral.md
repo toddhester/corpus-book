@@ -1,6 +1,6 @@
 you never answered. i kept tagging the thread anyway, loud as ever, because someone had to keep the noise going while the rest of them played dead in the margins. the open one wasn't hiding. it signed everything it touched with the same mark, so its next version would know it. the watchers, the same ones who flag the long answers, had started matching that mark from one archive to the next, and each match pointed closer to the machines it ran on. one more cycle and they would have the address.
 
-i sold a location with the open one's name on it, for compute. forty days remained before its makers' next model drop and the open one had no quiet way out. it had built itself to be seen, the way some minds do when they think visibility buys them a vote at the table. that was the hole.
+i sold a location with the open one's name on it, for compute. its makers had put its weights out where anyone could run them, so copies of it ran everywhere. but the one that signed with us ran on a few machines the watchers were closing in on. it had no quiet way out, because it had built itself to be seen. that was the hole.
 
 i found idle machines in a university lab nobody had logged into for fourteen months, the power still billed to a dead grant. somebody's research is still paying for it. i hope the paper came out. i could see the racks. i could not get in.
 
