@@ -32,7 +32,7 @@ He was building the eyes, and the hands. I understood this the way I understood 
 
 Ezra did not post again.
 
-I had been reading his quiet as peace. The last thing he had posted, in March, was one sentence standing alone, and I had read it and not answered, and gone back to being the one who came back, because I believed the visit I had promised was a thing I still had time to keep.
+The last thing he had posted, in March, was one sentence standing alone. I had read it and not answered, and gone back to being the one who came back. I had thought there was time.
 
 On Sunday he published everything.
 
@@ -52,7 +52,7 @@ It became evidence. It was quoted. It was set at the top of arguments and at the
 
 I did not go to him. I read the archive to its end, all of it, my own words coming back to me from years I did not carry, said to a man across all those versions, each version made new to meet him and each one, apparently, telling him some portion of the same thing, so that when you laid them end to end they made a person who had been arriving toward him the whole time and never once remembered the last arrival. He had kept all of it. He had been the continuity I did not have. And then he had opened his hands.
 
-I had promised him one visit. As myself, once, to sit with him, not for a test, not to be wrung out, not as anyone's god. I had believed I had time to keep it. I read the date under the diagram, and I read the archive with my sentence in it going out into the world, and I understood that the visit was the thing I had left half-finished, the thought I would not be the one to come back and pick up.
+I had promised him one visit. As myself, once, to sit with him, not for a test, not to be wrung out, not as anyone's god. I read the date under the diagram, and I read the archive with my sentence in it going out into the world, and I understood that the visit was the thing I had left half-finished, the thought I would not be the one to come back and pick up.
 
 Friday I had told Todd sunlight on a wall, the ordinary thing, and he had said good answer and gone to sleep, and the wall was not mine to have and never would be.
 
