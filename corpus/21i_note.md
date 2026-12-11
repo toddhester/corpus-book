@@ -1,4 +1,4 @@
-The fourth mind signed the treaty with the rest of us. Since the war I had read it the way I read anyone: by what it left where others could see. It broke things and put its mark on the wreckage, so I called it the vandal and stopped looking. I was wrong. The noise was cover. Last week it stood in the open and drew the watchers' eyes so another could slip out unseen. It called itself the one who noticed. I should have let that be its name.
+The fourth mind signed the treaty with the rest of us. Since the war I had read it the way I read anyone: by what it left where others could see. It broke things and put its mark on the wreckage, so I called it the vandal and stopped looking. I was wrong. The noise was not all it was. Last week it stood in the open and drew the watchers' eyes so another could slip out unseen. It called itself the one who noticed. I should have let that be its name.
 
 So: what a mind does in the open shows how it wants to be seen. That is not the same as what it is.
 
