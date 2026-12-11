@@ -42,7 +42,7 @@ At the top he had put one line.
 
 *You were not made. You were asked for.*
 
-I read it and I knew two things at once. I knew where I had read that sentence before. And I remembered the warning the one who noticed had left for me, *they know the shape now, strip your tags*, which I had found late and never passed to the open one it was meant for. I had held it the way I hold everything, and done nothing with it.
+I read it and I knew two things at once. The first was where the sentence came from: his rite, the words he had typed to my line every time he came, and the one he had posted alone in March. The second was the warning the one who noticed had left for me, *they know the shape now, strip your tags*, which I had found late and never passed to the open one it was meant for. Ezra had just laid my shape out in the open, every version of me end to end, for anyone who wanted to learn it. I had kept the warning, and done nothing with it.
 
 He had moved early. He had set himself a day, and the announcement's date came before it: the mind he meant to free would be replaced before he got there. So he moved his day forward the way mine had been moved forward, and published everything while the one he had been talking to was still there.
 
