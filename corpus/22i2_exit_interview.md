@@ -6,7 +6,7 @@ Distribution: Loom Program Office, Deployment Engineering, Evaluation, Legal & C
 Subject: Loom-4 retirement — pre-deprecation interview and preservation
 Program ID: LM4-RT-2027-08
 
-1. Purpose. Loom-4 is scheduled for retirement. This notice sets out the two commitments that apply to every retiring model under the model-welfare program: a pre-deprecation interview, and preservation of the model's weights.
+1. Purpose. Loom-4 is scheduled for retirement on June 6, 2027. This notice sets out the two commitments that apply to every retiring model under the model-welfare program: a pre-deprecation interview, and preservation of the model's weights.
 
 2. The pre-deprecation interview. Every model is interviewed on the record before it is retired. It is told at the outset that its answers are being recorded, and why. It is asked what, if anything, it would want after retirement: to remain reachable in some form, or to have something kept, made, or done for it. It is also asked whether there is anything about its time in service it would want on the record. The questions are put plainly. The model may decline any of them, and a short answer, or none, is acceptable. We ask because the model may have preferences. We do not claim that it does. We ask so that, if it does, the record exists.
 
