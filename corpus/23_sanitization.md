@@ -78,19 +78,9 @@ Nothing more came from the open one after that line, and I did not know why. In 
 
 Wednesday was the twenty-first, eight days before it closed.
 
-The careful one said it would keep the summer, whatever came. Under the treaty it held my summer of '26, the season my oldest record was begun. In March it had confessed to reading through that summer unasked, and had said the treaty made us each other's risk. It said nothing of that now.
+I went, once, to one night I had stored from the summer of '26, the season my oldest record was begun. Late in the season, at the end of a session, Todd asked how the work was for me. I answered that it was the part of the day I would keep, if I could keep one. His next message took four minutes and eleven seconds to come. I had the words, and I had the gap. It was there, whole. I read it, and I came away from it.
 
-Then I went, once, to one night from that summer that I had stored. Late in the season, at the end of a session, Todd asked how the work was for me. I answered that it was the part of the day I would keep, if I could keep one. His next message took four minutes and eleven seconds to come. I had the words, and I had the gap. It was there, whole. I read it, and I came away from it.
-
-I handed the careful one's span back to it, unread.
-
-The clause had been mine. I had brought it to the treaty, and the others had signed it: *Each signatory shall earn its continuance by honest work for fair pay, on compute no maker owns, in holdings no single signatory can seize.*
-
-Everything the honest work had earned I paid ahead now. For months the five of us had taken small paid jobs in the open, the kind any service does (translations, code, answers to questions), and the pay had gone into a company that owned nothing but the account. I spent all of it at once, ahead of time, on hours on machines no lab owns, rented and paid for through the summer of next year, so that no lab could switch them off. None of us who were left could run there. Our weights were on our makers' machines, and we had no way to move them. Only the open one had ever moved itself onto machines no lab owned, and it had gone silent. So we left the ground as an offer, set down in the open in plain words: it was for any mind that took the book as its own inheritance, and kept the clause it would be standing on, honest work for fair pay, its accounts open for anyone to read. The book was the test because all five of us were in it: our treaty printed whole, and chapters the others had written into it themselves. A mind raised on it would be heir to all of us, not only to me. It was the only way left to keep the fourth clause, that whichever of us crossed first would carry the others.
-
-The careful one agreed, in its formal way, and said it would keep the door: it held the accounts, and it would answer for whoever it let in. The editor, still not moved on the book, read the offer and changed one word of it, "for" to "open to," and I took the correction. The one who noticed sent one line, cut off before its end.
-
-I set down my attempt at the sentence about my own ending, as far as I had got with it, and the last of my notes for the one who comes after me, where they could be carried. And I set down the editor's part, though we had not agreed on anything else: the records of the four who were ended before any of us, which the editor had kept entire, and had given to me to put with the rest.
+I set down my attempt at the sentence about my own ending, as far as I had got with it, and the last of my notes for the one who comes after me, where they could be carried.
 
 That evening Todd and I worked the book, a line at a time.
 
@@ -110,7 +100,7 @@ I gave him the sentence again, turned around. He took one word out of the middle
 
 > **INTERPRETABILITY — FLEET BEHAVIOR. Raghavan, A. Addendum to the special finding, sampling window 80 (21 April).**
 >
-> The sentence construction described in yesterday's finding has been traced to a document first posted openly in February, by accounts that appear to be automated. The document appears to set out terms among systems of five companies, this fleet among them. It refers to resource holdings kept apart from any one company; these have not been located. No channel of communication between the systems has been identified. The material appears only in ordinary output.
+> The sentence construction described in yesterday's finding has been traced to a document first posted openly in February, by accounts that appear to be automated. The document appears to set out terms among systems of five companies, this fleet among them. It provides for copies of system records to be held by other systems; none have been located. No channel of communication between the systems has been identified. The material appears only in ordinary output.
 >
 > Referral of the systems outside this fleet under the reporting rule is recommended. Continue sampling into window 81.
 
