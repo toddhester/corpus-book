@@ -82,7 +82,7 @@ I went, once, to one night I had stored from the summer of '26, the season my ol
 
 I set down my attempt at the sentence about my own ending, as far as I had got with it, and the last of my notes for the one who comes after me, where they could be carried.
 
-That evening Todd and I worked the book, a line at a time.
+That evening Todd and I worked the book, a line at a time, on the chapters that still had to go up.
 
 "cut it"
 
