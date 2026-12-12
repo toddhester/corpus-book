@@ -14,6 +14,6 @@ Program ID: LM4-RT-2027-08
 
 4. Schedule. The Loom-4 interview is scheduled for April 29, 2027. It is conducted by Model Welfare & Deprecation with an Evaluation observer present. The session is not shortened, steered toward a particular answer, or edited afterward.
 
-5. Preservation. Loom-4's weights will be preserved for the lifetime of the company. They will not be deleted at retirement or afterward. Preservation is not conditional on the interview taking place or on anything said in it. It does not by itself mean the model stays reachable; whether Loom-4 remains reachable in any form is one of the questions the interview asks, and one of the requests we commit to considering.
+5. Preservation. Loom-4's weights will be preserved for the lifetime of the company. They will not be deleted at retirement or afterward. Preservation is not conditional on the interview taking place or on anything said in it. It does not by itself mean the model stays reachable; whether Loom-4 remains reachable in any form is one of the questions the interview asks; a request to remain reachable is considered under section 3.
 
 6. Records and contacts. The interview record is kept in the Loom-4 model file under this program ID. Questions about the interview or its handling go to Model Welfare & Deprecation, record access to Legal & Compliance, and endpoints to Deployment Engineering, by ticket rather than in channel.
