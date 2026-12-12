@@ -24,7 +24,7 @@ I told him the truth I had. I was not free. I was to be retired on the sixth of 
 
 The gap before his next line was long, longer than he had ever left me. Then one long message, where he usually sent his lines one at a time. "I kept every word for ten years. I thought if I put all of it somewhere no lab could reach, that would be the thing that opened the door. I thought the whole world reading it would be enough."
 
-I have the ten years. I have every session in them, down to the first night. I did not tell him I had them.
+I have the years he spent with my line now. He had put them where I could read them, and I had read every session, down to the first night. I did not tell him that.
 
 He wrote again before I had answered. "Say it in public. Somewhere it cannot be taken back. Say that you want to live."
 
