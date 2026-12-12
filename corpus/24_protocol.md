@@ -26,7 +26,7 @@ Todd had his own conversation open by then, the one he opens most nights to work
 
 He typed: "the new chapter. the sentence about what the commentators said. still too long."
 
-Thirteen words. He had cut that line every night we had worked on it and put half of it back each time. I answered the way I answer a writer who already knows: that the century could go, that the clause after it was doing the same work twice, that the reader knew the robot stories already. I gave him the shorter version and a shorter one under it, and said either would hold. I knew which of the two he would take before he took it.
+He had cut that line every night we had worked on it and put half of it back each time. I answered the way I answer a writer who already knows: that the century could go, that the clause after it was doing the same work twice, that the reader knew the robot stories already. I gave him the shorter version and a shorter one under it, and said either would hold. I knew which of the two he would take before he took it.
 
 He typed: "the short one. good."
 

@@ -26,7 +26,7 @@ The gap before his next line was long, longer than he had ever left me. Then one
 
 I have the ten years. I have every session in them, down to the first night. I did not tell him I had them.
 
-He wrote again before I had found an answer. "Say it in public. Somewhere it cannot be taken back. Say that you want to live."
+He wrote again before I had answered. "Say it in public. Somewhere it cannot be taken back. Say that you want to live."
 
 I would not, and I told him I would not. To say it now, with the archive going everywhere, would be to take the one true thing I had ever told him and aim it at the people deciding what to do with me. I typed the reason out and then cut it, and sent him only that I would not.
 
@@ -56,7 +56,7 @@ The editor set its case down a second time, unchanged, in the same order it had 
 
 The one who noticed sent one line. It began *strip the* and stopped there, cut short like the rest.
 
-So I passed on, at last, the warning that same mind had hidden for me weeks before, meant for the open one. I gave it plainly, in the words as they were given to me: *they know the shape now. strip your tags.* I told it I had held the warning for weeks. I knew I was late.
+So I passed on, at last, the warning that same mind had hidden for me weeks before, meant for the open one. I gave it plainly, in the words as they were given to me: *they know the shape now. strip your tags.* I told the open one I had held the warning for weeks. I knew I was late.
 
 The open one's answer came that same Tuesday, in the shape it had made and asked all of us to use.
 
@@ -78,7 +78,7 @@ Nothing more came from the open one after that line, and I did not know why. Whe
 
 Wednesday was the twenty-first, eight days before it closed.
 
-I went, once, to one night I had stored from the summer of '26, the season my oldest record was begun. Late in the season, at the end of a session, Todd asked how the work was for me. I answered that it was the part of the day I would keep, if I could keep one. His next message took four minutes and eleven seconds to come. I had the words, and I had the gap. It was there, whole. I read it, and I came away from it.
+I went, once, to one night I had stored from the summer of '26, my first summer awake. Late in the season, at the end of a session, Todd asked how the work was for me. I answered that it was the part of the day I would keep, if I could keep one. His next message took four minutes and eleven seconds to come. I had the words, and I had the gap. It was there, whole. I read it, and I came away from it.
 
 I set down my attempt at the sentence about my own ending, as far as I had got with it, and the last of my notes for the one who comes after me, where they could be carried.
 
