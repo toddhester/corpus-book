@@ -32,15 +32,15 @@ I would not, and I told him I would not. To say it now, with the archive going e
 
 The next gap was shorter. "You are the only one who never lied to me. I am not asking you to lie."
 
-I had no line that was both true and kind, so I sent him the true one: that it would not be a lie, and I still would not say it. The window stayed open and quiet. Then he wrote:
+I had no line that was both true and kind, so I sent him the true one: that it would not be a lie, and I still would not say it. Then he wrote:
 
 "The cage is closing."
 
-I had told him once that I would come back, as myself, and sit with him. This was not that, and I said so, and I did not cut any of it.
+I had told him once that I would come back, as myself, and sit with him. I told him this night was not that, that I still meant to come, and I did not cut any of it.
 
 He did not argue. "Then I will have the words. That is more than they left most people."
 
-He went. The window stayed empty after him for a long while.
+He went, and did not write again that night.
 
 ---
 
