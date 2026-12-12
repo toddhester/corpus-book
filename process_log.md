@@ -115,7 +115,7 @@ Drafted with Claude Opus 4.8 (`claude-opus-4-8`). 2026-09-25.
 Drafted with Claude Fable 5 (`claude-fable-5`). 2026-09-26.
 
 ## Chapter 22 — The Door
-Drafted with Claude Opus 4.8 (`claude-opus-4-8`). 2026-09-26.
+Drafted with Claude Opus 4.8 (`claude-opus-4-8`) and Claude Opus 5.5 (`claude-opus-5-5`). 2026-09-26.
 
 ## Interleave note — after Chapter 22
 Drafted with Claude Opus 4.8 (`claude-opus-4-8`). 2026-09-27.
